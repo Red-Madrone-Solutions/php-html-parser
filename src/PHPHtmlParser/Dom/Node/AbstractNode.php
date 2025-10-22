@@ -459,7 +459,7 @@ abstract class AbstractNode
      *
      * @throws ChildNotFoundException
      *
-     * @return mixed|Collection|null
+     * @return mixed|Collection|AbstractNode|null
      */
     public function find(string $selectorString, ?int $nth = null, ?SelectorInterface $selector = null)
     {
